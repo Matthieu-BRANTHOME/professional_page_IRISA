@@ -616,6 +616,7 @@ ol.pubs.j > li::before { content: "[J" counter(pub) "]"; }
 ol.pubs.c > li::before { content: "[C" counter(pub) "]"; }
 ol.pubs.w > li::before { content: "[W" counter(pub) "]"; }
 ol.pubs.t > li::before { content: "[T" counter(pub) "]"; }
+ol.pubs.o > li::before { content: "[O" counter(pub) "]"; }
 
 /* ---------- Venue ranking badge ---------- */
 
